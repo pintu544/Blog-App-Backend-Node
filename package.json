@@ -8,7 +8,7 @@
     "start": "nodemon index.js ,js"
   },
   "keywords": [],
-  "author": "Pintu Kumar",
+  "author": "",
   "license": "ISC",
   "dependencies": {
     "bcryptjs": "^2.4.3",
